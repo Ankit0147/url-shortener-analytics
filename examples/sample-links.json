@@ -1,0 +1,23 @@
+{
+    "_comment": "SAMPLE DATA ONLY \u2014 fictional links showing the on-disk storage shape. Not real usage data. Copy to data/links.json only if you want to explore the API with pre-filled records.",
+    "links": [
+        {
+            "clicks": [
+                {
+                    "device": "mobile",
+                    "referrer": "direct",
+                    "timestamp": "2026-01-01T10:00:00.000Z"
+                },
+                {
+                    "device": "desktop",
+                    "referrer": "news.example.com",
+                    "timestamp": "2026-01-02T09:30:00.000Z"
+                }
+            ],
+            "code": "sample1",
+            "createdAt": "2026-01-01T00:00:00.000Z",
+            "expiresAt": null,
+            "originalUrl": "https://example.com/sample-landing-page"
+        }
+    ]
+}
